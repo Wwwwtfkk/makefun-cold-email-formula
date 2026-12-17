@@ -1,19 +1,20 @@
-"""The Cold-Email Subject Line Formula: text to /output/entry.txt."""
-import os
+"""Cold-email subject formula: the result, minus the usual pain."""
 
-# Reusable formula plus one filled example, under 40 words total.
-TEXT = (
+import os
+from pathlib import Path
+
+ENTRY = (
     "Formula: [Their result] without [their usual pain]?\n"
     "Example: More demos without hiring another rep?"
 )
+OUTPUT_PATH = Path("/output/entry.txt")
 
 
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(TEXT + "\n")
-    print(TEXT)
+def write_entry() -> str:
+    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT_PATH.write_text(ENTRY + "\n", encoding="utf-8")
+    return ENTRY
 
 
 if __name__ == "__main__":
-    main()
+    print(write_entry())

@@ -4,7 +4,10 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/Wwwwtfkk/makefun-cold-email-formula/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/leaderboard)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/Wwwwtfkk/makefun-cold-email-formula/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 
-A small Python program that writes its entry text to `/output/entry.txt`.
+A subject-line formula built on the result minus the usual pain.
+Swap in any outcome and any cost the reader already complains about.
+The formula and its example are written to `/output/entry.txt`.
+Under forty words in total, so a busy stranger can judge it fast.
 
 ## Run it
 
